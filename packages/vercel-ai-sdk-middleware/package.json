@@ -1,0 +1,48 @@
+{
+  "name": "@soterai/vercel-ai-sdk-middleware",
+  "version": "0.2.1",
+  "description": "Soter is a safety layer for AI chatbots, agents, RAG systems, and LLM applications.",
+  "homepage": "https://soterai.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yashchauhan66/Soter-AI.git",
+    "directory": "packages/vercel-ai-sdk-middleware"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "!dist/**/*.map",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && node ../../scripts/minify-published-dist.mjs ."
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "keywords": [
+    "soter",
+    "ai-chatbot",
+    "llm-security",
+    "prompt-injection",
+    "jailbreak-detection",
+    "pii-redaction",
+    "chatbot-protection",
+    "rag-security",
+    "ai-safety",
+    "ai-agents"
+  ],
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
